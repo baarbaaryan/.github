@@ -6,7 +6,8 @@ body:
     attributes:
       value: |
         This form defines a bounded task. It grants no authority to sign, authorise, deploy or publish.
-        Read `AGENTS.md` and `.github/AGENT_GITHUB_CONTRACT.md` before starting.
+        Read the local agent instructions and contribution rules where present.
+        Look for related work before starting. Use the existing issue for follow-ups.
   - type: dropdown
     id: role
     attributes:
@@ -26,7 +27,7 @@ body:
     id: task
     attributes:
       label: Task
-      description: One concrete outcome, in one or two sentences.
+      description: Give one independently verifiable outcome. Link related work and name the person or agent integrating it.
     validations:
       required: true
   - type: textarea
@@ -47,7 +48,7 @@ body:
     id: evidence
     attributes:
       label: Evidence required
-      description: Commands, checks, receipts or sources that must be attached to the pull request.
+      description: List reproducible checks. Link the PR and record the target, verified result, gaps and next owner here when work changes hands.
     validations:
       required: true
   - type: textarea
