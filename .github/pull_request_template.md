@@ -1,15 +1,21 @@
-## What changed
+## What changed and why
 
-## Why
+<!-- Link the task. Name this step's integrator, scope and dependencies. -->
 
 ## Evidence
 
-- [ ] The exact commands and their results are in this description.
-- [ ] The `gate` check is green.
+<!-- Record the tested commit, exact checks, results and any omissions.
+Separate local results, required GitHub checks and device testing. -->
+
+## Decision and handoff
+
+<!-- Who can merge this step under the repository's rules?
+Once complete, the authorised integrator merges the reviewed revision and
+verifies the result on the target. Use this PR's commit and merge links.
+If blocked, keep safe progress on a pushed draft and name the blocker.
+Give the next owner one concrete action or say the task is complete. -->
 
 ## Risk and rollback
 
-## Boundary
-
-This is an unsigned proposal. It does not sign, authorise, deploy, publish, merge itself or
-adopt anything. Merge only with the owner's approval and a green `gate`.
+<!-- How can another contributor check or reverse this step?
+This template grants no authority to merge, sign, deploy or publish. -->
